@@ -1,0 +1,20 @@
+# Compiled Go binaries
+portpulse
+*.exe
+*.msi
+*.dll
+*.so
+*.dylib
+
+# Test binary & coverage
+*.test
+*.out
+
+# Go workspace file
+go.work
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
